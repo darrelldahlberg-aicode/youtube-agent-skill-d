@@ -107,3 +107,7 @@ writes the line without it.
 ## Licence
 
 MIT. Use it, change it, ship it.
+
+## ChatGPT and Codex
+
+This fork also includes a [ChatGPT compatibility guide](CHATGPT.md), a repo-local [Codex skill adapter](.agents/skills/youtube-production/SKILL.md) and six-helper compatibility tests. It retains all eleven original skill folders and Python tools. The ChatGPT private skill plugin is an optional conversational entry point; the source repo remains canonical. No account upload, rendering or publishing is activated by installing it.
